@@ -39,3 +39,8 @@ files:
             # test_opdracht.py
         'verantwoording.txt': |
             Schrijf hier je verantwoording
+
+check:
+    tool: checkpy
+    repo: minprog/checks
+    args: -m meesterproef opdracht
