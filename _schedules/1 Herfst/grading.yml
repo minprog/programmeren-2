@@ -111,6 +111,12 @@ workshop_profiling:
     submits:
         profiling: 0
 
+workshop_police:
+    type: points
+    show_overview: true
+    submits:
+        police: 0
+
 workshops:
     type: points
     show_progress: true
